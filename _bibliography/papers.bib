@@ -1,34 +1,36 @@
 ---
 ---
 @misc{an2026omnimodalllmsknowsay,
-      title={Omni-Modal LLMs Know More Than They Say}, 
-      author={An, Na Min and Kim, Taekyung and Yu, Jaemyung and Shim, Hyunjung and Han, Dongyoon},
-      year={2026},
-      preview={tma.png},
-      url="https://arxiv.org/abs/2610.16135", 
-      arxiv="2610.16135",
-      abstract="Omni-modal large language models (Omni-LLMs) extend LLMs to process heterogeneous modalities (e.g., vision, audio, and IMU signals) alongside language, enabling a broader range of multimodal tasks. Yet we find that these models often fail to express information from non-textual modalities even when they perceive it correctly. We term this disconnect knows-but-cannot-say. To investigate this phenomenon, we introduce Token-level Modality Alignment (TMA), which measures the alignment between individual modality representations and response representations. Our analysis shows that non-textual representations are less aligned with response tokens and receive less attention than textual representations, suggesting a potential explanation for uneven modality preferences. Motivated by these findings, we propose OmniCatalyst, a simple perceive → infer strategy that complements the original modality inputs with self-generated text, making non-textual knowledge more accessible. Across seven Omni-LLMs, OmniCatalyst consistently improves performance (+7.29%) and yields more balanced modality preferences, with further gains from diverse training strategies. Further analysis demonstrates that the knowledge extraction phases increase TMA, suggesting that improved alignment makes non-textual information more accessible during response generation. In summary, our findings uncover how Omni-LLMs can better express modality knowledge through language. Our code is available at https://github.com/naver-ai/OmniLLM."
+  title={Omni-Modal LLMs Know More Than They Say}, 
+  author={An, Na Min and Kim, Taekyung and Yu, Jaemyung and Shim, Hyunjung and Han, Dongyoon},
+  year={2026},
+  preview={tma.png},
+  url="https://arxiv.org/abs/2610.16135", 
+  arxiv="2610.16135",
+  abstract="Omni-modal large language models (Omni-LLMs) extend LLMs to process heterogeneous modalities (e.g., vision, audio, and IMU signals) alongside language, enabling a broader range of multimodal tasks. Yet we find that these models often fail to express information from non-textual modalities even when they perceive it correctly. We term this disconnect knows-but-cannot-say. To investigate this phenomenon, we introduce Token-level Modality Alignment (TMA), which measures the alignment between individual modality representations and response representations. Our analysis shows that non-textual representations are less aligned with response tokens and receive less attention than textual representations, suggesting a potential explanation for uneven modality preferences. Motivated by these findings, we propose OmniCatalyst, a simple perceive → infer strategy that complements the original modality inputs with self-generated text, making non-textual knowledge more accessible. Across seven Omni-LLMs, OmniCatalyst consistently improves performance (+7.29%) and yields more balanced modality preferences, with further gains from diverse training strategies. Further analysis demonstrates that the knowledge extraction phases increase TMA, suggesting that improved alignment makes non-textual information more accessible during response generation. In summary, our findings uncover how Omni-LLMs can better express modality knowledge through language. Our code is available at https://github.com/naver-ai/OmniLLM."
 }
 
 @article{kim2026largevisionlanguagemodelsready,
   title={Are Large Vision-Language Models Ready to Guide Blind and Low-Vision Individuals?},
   author={Kim$*$, Eunki and An$*$, Na Min and Kang, Wan Ju and Kim, Sangryul and Thorne, James and Shim, Hyunjung},
-  journal={COLM},
+  booktitle={COLM},
   year={2026},
   preview={vlguide.png},
   url=https://arxiv.org/abs/2510.00766,
   arxiv="2510.00766",
+  pdf={https://proceedings.colm.cc/paper_files/paper/2026/file/7c180af017258d239bac6248d1eb26ac-Paper-Conference.pdf},
   note = {$*$ indicates equal contribution.},
   abstract="Large Vision-Language Models (LVLMs) demonstrate a promising direction for assisting individuals with blindness or low-vision (BLV). Yet, measuring their true utility in real-world scenarios is challenging because evaluating whether their descriptions are BLV-informative requires a fundamentally different approach from assessing standard scene descriptions. While the 'VLM-as-a-metric' or 'LVLM-as-a-judge' paradigm has emerged, existing evaluators still fall short of capturing the unique requirements of BLV-centric evaluation, lacking at least one of the following key properties: (1) High correlation with human judgments, (2) Long instruction understanding, (3) Score generation efficiency, and (4) Multi-dimensional assessment. To this end, we propose a unified framework to bridge the gap between automated evaluation and actual BLV needs. First, we conduct an in-depth user study with BLV participants to understand and quantify their navigational preferences, curating VL-GUIDEDATA, a large-scale BLV user-simulated preference dataset containing image-request-response-score pairs. We then leverage the dataset to develop an accessibility-aware evaluator, VL-GUIDE-S, which outperforms existing (L)VLM judges in both human alignment and inference efficiency. Notably, its effectiveness extends beyond a single domain, demonstrating strong performance across multiple fine-grained, BLV-critical dimensions. We hope our work lays as a foundation for automatic AI judges that advance safe, barrier-free navigation for BLV users."}
 
 @article{an2025copatchzeroshotreferringimage,
   title={Blind to Position, Biased in Language: Probing Mid-Layer Representational Bias in Vision-Language Encoders for Zero-Shot Language-Grounded Spatial Understanding},
   author={An$*$, Na Min and Kang$*$, Inha and Lee, Minhyun and Shim, Hyunjung},
-  journal={ECCV},
+  booktitle={ECCV},
   year={2026},
   preview={b2g.png},
   url=https://www.arxiv.org/abs/2509.23098,
   arxiv="2509.23098",
+  pdf={https://link.springer.com/content/pdf/10.1007/978-3-032-37350-2_21.pdf},
   note = {$*$ indicates equal contribution.},
   abstract="Vision-Language Encoders (VLEs) are widely adopted as the backbone of zero-shot referring image segmentation (RIS), enabling text-guided localization without task-specific training. However, prior works underexplored the underlying biases within mid-layer representations that preserve positional and language-specific information. Through layer-wise investigation, we reveal that the conventionally used final-layer multimodal embeddings prioritize global semantic alignment, leading to two coupled consequences. First, vision embeddings exhibit weak sensitivity to positional cues. Second, multilingual text embeddings form language-dependent geometric shifts within the shared space. Motivated by these findings, we identify an underexplored pathway within VLE mid-layers to construct a spatial map, applicable for improving zero-shot RIS by 1-7 mIoU on nine RefCOCO benchmarks. Furthermore, leveraging mixed-language mid-layer embeddings yields enhanced spatial grounding accuracy (+7-8 mIoU and IoU@50), albeit with increased inference cost, and also improves performance on the zero-shot text-to-image retrieval task. Our work opens up the discussion about the effects of effective representational bias probing of VLEs for enhanced spatial grounding."
   }
@@ -36,22 +38,24 @@
 @article{an2026interpretable,
   title={Interpretable Debiasing of Vision-Language Models for Social Fairness},
   author={An, Na Min and Jang, Yoonna and Hirota, Yusuke and Hachiuma, Ryo and Augenstein, Isabelle and Shim, Hyunjung},
-  journal={CVPR},
+  booktitle={CVPR},
   year={2026},
   preview={debiaslens.png},
   url=https://arxiv.org/abs/2602.24014,
   arxiv="2602.24014",
+  pdf={https://openaccess.thecvf.com/content/CVPR2026/papers/An_Interpretable_Debiasing_of_Vision-Language_Models_for_Social_Fairness_CVPR_2026_paper.pdf
   abstract="The rapid advancement of Vision-Language models (VLMs) has raised growing concerns that their black-box reasoning processes could lead to unintended forms of social bias. Current debiasing approaches focus on mitigating surface-level bias signals through post-hoc learning or test-time algorithms, while leaving the internal dynamics of the model largely unexplored. In this work, we introduce an interpretable, model-agnostic bias mitigation framework, DeBiasLens, that localizes social attribute neurons in VLMs through sparse autoencoders (SAEs) applied to multimodal encoders. Building upon the disentanglement ability of SAEs, we train them on facial image or caption datasets without corresponding social attribute labels to uncover neurons highly responsive to specific demographics, including those that are underrepresented. By selectively deactivating the social neurons most strongly tied to bias for each group, we effectively mitigate socially biased behaviors of VLMs without degrading their semantic knowledge. Our research lays the groundwork for future auditing tools, prioritizing social fairness in emerging real-world AI systems."
   }
 
 @article{kim2026worldframeunderstandingculture,
   title={World in a Frame: Understanding Culture Mixing as a New Challenge for Vision-Language Models},
   author={Kim$*$, Eunsu and Park$*$, Junyeong and An$*$, Na Min and Kim, Junseong and Patel, Hitesh Laxmichand and Jin, Jiho and Kruk, Julia and Agarwal, Amit and Panda, Srikant and Ilasariya, Fenal Ashokbhai and Shim, Hyunjung and Oh, Alice},
-  journal={CVPR},
+  booktitle={CVPR},
   year={2026},
   preview={culturemix.png},
   url=https://arxiv.org/abs/2511.22787,
   arxiv="2511.22787",
+  pdf={https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_World_in_a_Frame_Understanding_Culture_Mixing_as_a_New_CVPR_2026_paper.pdf},
   note = {$*$ indicates equal contribution.},
   abstract="In a globalized world, cultural elements from diverse origins frequently appear together within a single visual scene. We refer to these as culture mixing scenarios, yet how Large Vision-Language Models (LVLMs) perceive them remains underexplored. We investigate culture mixing as a critical challenge for LVLMs and examine how current models behave when cultural items from multiple regions appear together. To systematically analyze these behaviors, we construct CultureMix, a food Visual Question Answering (VQA) benchmark with 23k diffusion-generated, human-verified culture mixing images across four subtasks: (1) food-only, (2) food+food, (3) food+background, and (4) food+food+background. Evaluating 10 LVLMs, we find consistent failures to preserve individual cultural identities in mixed settings. Models show strong background reliance, with accuracy dropping 14% when cultural backgrounds are added to food-only baselines, and they produce inconsistent predictions for identical foods across different contexts. To address these limitations, we explore three robustness strategies. We find supervised fine-tuning using a diverse culture mixing dataset substantially improve model consistency and reduce background sensitivity. We call for increased attention to culture mixing scenarios as a critical step toward developing LVLMs capable of operating reliably in culturally diverse real-world environments."
   }
@@ -59,7 +63,7 @@
 @article{park2025alignedstereotypicalhiddeninfluence,
   title={Aligned but Stereotypical? The Hidden Influence of System Prompts on Social Bias in LVLM-Based Text-to-Image Models},
   author={Park$*$, NaHyeon and An$*$, Na Min and Kim$*$, Kunhee and Yoon, Soyeon and Huo, Jiahao and Shim, Hyunjung},
-  journal={ICLR RSI Workshop},
+  booktitle={ICLR RSI Workshop},
   year={2026},
   preview={fairpro.png},
   url=https://arxiv.org/abs/2512.04981,
@@ -69,20 +73,21 @@
   }
 
 @article{waheed2025vlmguidedvisualplacerecognition,
-      title={VLM-Guided Visual Place Recognition for Planet-Scale Geo-Localization}, 
-      author={Waheed, Sania and An, Na Min and Milford, Michael and Ramchurn, Sarvapali D. and Ehsan, Shoaib},
-      journal={ACRA},
-      year={2025},
-      preview={vpr.png},
-      url=https://arxiv.org/abs/2507.17455,
-      arxiv="2507.17455",
-      abstract="Geo-localization from a single image at planet scale (essentially an advanced or extreme version of the kidnapped robot problem) is a fundamental and challenging task in applications such as navigation, autonomous driving and disaster response due to the vast diversity of locations, environmental conditions, and scene variations. Traditional retrieval-based methods for geo-localization struggle with scalability and perceptual aliasing, while classification-based approaches lack generalization and require extensive training data. Recent advances in vision-language models (VLMs) offer a promising alternative by leveraging contextual understanding and reasoning. However, while VLMs achieve high accuracy, they are often prone to hallucinations and lack interpretability, making them unreliable as standalone solutions. In this work, we propose a novel hybrid geo-localization framework that combines the strengths of VLMs with retrieval-based visual place recognition (VPR) methods. Our approach first leverages a VLM to generate a prior, effectively guiding and constraining the retrieval search space. We then employ a retrieval step, followed by a re-ranking mechanism that selects the most geographically plausible matches based on feature similarity and proximity to the initially estimated coordinates. We evaluate our approach on multiple geo-localization benchmarks and show that it consistently outperforms prior state-of-the-art methods, particularly at street (up to 4.51%) and city level (up to 13.52%). Our results demonstrate that VLM-generated geographic priors in combination with VPR lead to scalable, robust, and accurate geo-localization systems."
+  title={VLM-Guided Visual Place Recognition for Planet-Scale Geo-Localization}, 
+  author={Waheed, Sania and An, Na Min and Milford, Michael and Ramchurn, Sarvapali D. and Ehsan, Shoaib},
+  booktitle={ACRA},
+  year={2025},
+  preview={vpr.png},
+  url=https://arxiv.org/abs/2507.17455,
+  pdf={https://arxiv.org/pdf/2507.17455},
+  arxiv="2507.17455",
+  abstract="Geo-localization from a single image at planet scale (essentially an advanced or extreme version of the kidnapped robot problem) is a fundamental and challenging task in applications such as navigation, autonomous driving and disaster response due to the vast diversity of locations, environmental conditions, and scene variations. Traditional retrieval-based methods for geo-localization struggle with scalability and perceptual aliasing, while classification-based approaches lack generalization and require extensive training data. Recent advances in vision-language models (VLMs) offer a promising alternative by leveraging contextual understanding and reasoning. However, while VLMs achieve high accuracy, they are often prone to hallucinations and lack interpretability, making them unreliable as standalone solutions. In this work, we propose a novel hybrid geo-localization framework that combines the strengths of VLMs with retrieval-based visual place recognition (VPR) methods. Our approach first leverages a VLM to generate a prior, effectively guiding and constraining the retrieval search space. We then employ a retrieval step, followed by a re-ranking mechanism that selects the most geographically plausible matches based on feature similarity and proximity to the initially estimated coordinates. We evaluate our approach on multiple geo-localization benchmarks and show that it consistently outperforms prior state-of-the-art methods, particularly at street (up to 4.51%) and city level (up to 13.52%). Our results demonstrate that VLM-generated geographic priors in combination with VPR lead to scalable, robust, and accurate geo-localization systems."
 }
 
 @article{waheed2025image,
   title={Image Embedding Sampling Method for Diverse Captioning},
   author={Waheed$*$, Sania and An$*$, Na Min},
-  journal={EMNLP Main},
+  booktitle={EMNLP Main},
   year={2025},
   preview={hbop.png},
   url=https://arxiv.org/abs/2502.10118,
@@ -95,7 +100,7 @@
 @inproceedings{an-etal-2025-i0t,
   title={I0T: Embedding Standardization Method Towards Zero Modality Gap},
   author={An$*$, Na Min and Kim$*$, Eunki and Thorne, James and Shim, Hyunjung},
-  booktitle={ACL (Outstanding; Top 1%, 26 out of ~3,000 accepted papers)},
+  booktitle={ACL Main (Outstanding; Top 1%, 26 out of ~3,000 accepted papers)},
   year = {2025},
   preview={I0T.png},
   url=https://arxiv.org/pdf/2412.14384,
@@ -108,7 +113,7 @@
 @inproceedings{bayramli2025diffusion,
   title={Diffusion Models Through a Global Lens: Are They Culturally Inclusive?},
   author={Bayramli$*$, Zahra and Suleymanzade$*$, Ayhan and An, Na Min and Ahmad, Huzama and Kim, Eunsu and Park, Junyeong and Thorne, James and Oh, Alice},
-  booktitle={ACL (Oral; Top 8%, 243 out of ~3,000 accepted papers)},
+  booktitle={ACL Main (Oral; Top 8%, 243 out of ~3,000 accepted papers)},
   year={2025},
   url=https://arxiv.org/abs/2502.08914,
   pdf={https://aclanthology.org/2025.acl-long.1503.pdf},
@@ -131,19 +136,19 @@
 }
 
 @inproceedings{kim-etal-2025-tom,
-    title = "{WHEN} {TOM} {EATS} {KIMCHI}: Evaluating Cultural Awareness of Multimodal Large Language Models in Cultural Mixture Contexts",
-    author={Kim$*$, Jun Seong and Thu$*$, Kyaw Ye and Ismayilzada, Javad and Park, Junyeong and Kim, Eunsu and Ahmad, Huzama and An, Na Min and Thorne, James and Oh, Alice},
-    booktitle = "NAACL C3NLP Workshop (Outstanding Paper)",
-    year = "2025",
-    publisher = "Association for Computational Linguistics",
-    url=https://aclanthology.org/2025.c3nlp-1.11/,
-    pdf = {https://aclanthology.org/2025.c3nlp-1.11.pdf},
-    preview={tom_kimchi.png},
-    doi = "10.18653/v1/2025.c3nlp-1.11",
-    arxiv="2503.16826",
-    note = {$*$ indicates equal contribution.},
-    pages = "143--154",
-    abstract = "In a highly globalized world, it is important for multi-modal large language models (MLLMs) to recognize and respond correctly to mixed-cultural inputs.For example, a model should correctly identify kimchi (Korean food) in an image both when an Asian woman is eating it, as well as an African man is eating it.However, current MLLMs show an over-reliance on the visual features of the person, leading to misclassification of the entities. To examine the robustness of MLLMs to different ethnicity, we introduce MIXCUBE, a cross-cultural bias benchmark, and study elements from five countries and four ethnicities. Our findings reveal that MLLMs achieve both higher accuracy and lower sensitivity to such perturbation for high-resource cultures, but not for low-resource cultures. GPT-4o, the best-performing model overall, shows up to 58{\%} difference in accuracy between the original and perturbed cultural settings in low-resource cultures"
+  title = "{WHEN} {TOM} {EATS} {KIMCHI}: Evaluating Cultural Awareness of Multimodal Large Language Models in Cultural Mixture Contexts",
+  author={Kim$*$, Jun Seong and Thu$*$, Kyaw Ye and Ismayilzada, Javad and Park, Junyeong and Kim, Eunsu and Ahmad, Huzama and An, Na Min and Thorne, James and Oh, Alice},
+  booktitle = "NAACL C3NLP Workshop (Outstanding Paper)",
+  year = "2025",
+  publisher = "Association for Computational Linguistics",
+  url=https://aclanthology.org/2025.c3nlp-1.11/,
+  pdf = {https://aclanthology.org/2025.c3nlp-1.11.pdf},
+  preview={tom_kimchi.png},
+  doi = "10.18653/v1/2025.c3nlp-1.11",
+  arxiv="2503.16826",
+  note = {$*$ indicates equal contribution.},
+  pages = "143--154",
+  abstract = "In a highly globalized world, it is important for multi-modal large language models (MLLMs) to recognize and respond correctly to mixed-cultural inputs.For example, a model should correctly identify kimchi (Korean food) in an image both when an Asian woman is eating it, as well as an African man is eating it.However, current MLLMs show an over-reliance on the visual features of the person, leading to misclassification of the entities. To examine the robustness of MLLMs to different ethnicity, we introduce MIXCUBE, a cross-cultural bias benchmark, and study elements from five countries and four ethnicities. Our findings reveal that MLLMs achieve both higher accuracy and lower sensitivity to such perturbation for high-resource cultures, but not for low-resource cultures. GPT-4o, the best-performing model overall, shows up to 58{\%} difference in accuracy between the original and perturbed cultural settings in low-resource cultures"
 }
 
 @article{an2025machine,
@@ -172,43 +177,43 @@
 }
 
 @inproceedings{an-etal-2024-capturing,
-    title = "Capturing the Relationship Between Sentence Triplets for {LLM} and Human-Generated Texts to Enhance Sentence Embeddings",
-    author = "An, Na Min  and
-      Waheed, Sania  and
-      Thorne, James",
-    editor = "Graham, Yvette  and
-      Purver, Matthew",
-    booktitle = "EACL Findings",
-    year = "2024",
-    address = "St. Julian{'}s, Malta",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/2024.findings-eacl.43",
-    pages = "624--638",
-    preview={pna.png},
-    pdf={https://aclanthology.org/2024.findings-eacl.43.pdf},
-    abstract = "Deriving meaningful sentence embeddings is crucial in capturing the semantic relationship between texts. Recent advances in building sentence embedding models have centered on replacing traditional human-generated text datasets with those generated by LLMs. However, the properties of these widely used LLM-generated texts remain largely unexplored. Here, we evaluate the quality of the LLM-generated texts from four perspectives (Positive Text Repetition, Length Difference Penalty, Positive Score Compactness, and Negative Text Implausibility) and find that there exists an inherent difference between human and LLM-generated datasets. To further enhance sentence embeddings using both human and LLM-generated datasets, we propose a novel loss function that incorporates Positive-Negative sample Augmentation (PNA) within the contrastive learning objective. Our results demonstrate that PNA effectively mitigates the sentence anisotropy problem in Wikipedia corpus (-7{\%} compared to CLHAIF) and simultaneously improves the Spearman{'}s correlation in standard Semantic Textual Similarity (STS) tasks (+1.47{\%} compared to CLHAIF).",
+  title = "Capturing the Relationship Between Sentence Triplets for {LLM} and Human-Generated Texts to Enhance Sentence Embeddings",
+  author = "An, Na Min  and
+    Waheed, Sania  and
+    Thorne, James",
+  editor = "Graham, Yvette  and
+    Purver, Matthew",
+  booktitle = "Findings of EACL",
+  year = "2024",
+  address = "St. Julian{'}s, Malta",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2024.findings-eacl.43",
+  pages = "624--638",
+  preview={pna.png},
+  pdf={https://aclanthology.org/2024.findings-eacl.43.pdf},
+  abstract = "Deriving meaningful sentence embeddings is crucial in capturing the semantic relationship between texts. Recent advances in building sentence embedding models have centered on replacing traditional human-generated text datasets with those generated by LLMs. However, the properties of these widely used LLM-generated texts remain largely unexplored. Here, we evaluate the quality of the LLM-generated texts from four perspectives (Positive Text Repetition, Length Difference Penalty, Positive Score Compactness, and Negative Text Implausibility) and find that there exists an inherent difference between human and LLM-generated datasets. To further enhance sentence embeddings using both human and LLM-generated datasets, we propose a novel loss function that incorporates Positive-Negative sample Augmentation (PNA) within the contrastive learning objective. Our results demonstrate that PNA effectively mitigates the sentence anisotropy problem in Wikipedia corpus (-7{\%} compared to CLHAIF) and simultaneously improves the Spearman{'}s correlation in standard Semantic Textual Similarity (STS) tasks (+1.47{\%} compared to CLHAIF).",
 }
 
 @inproceedings{lee-etal-2023-large,
-    title = "Can Large Language Models Capture Dissenting Human Voices?",
-    author = "Lee$*$, Noah  and
-      An$*$, Na Min  and
-      Thorne, James",
-    editor = "Bouamor, Houda  and
-      Pino, Juan  and
-      Bali, Kalika",
-    booktitle = "EMNLP Main",
-    year = "2023",
-    address = "Singapore",
-    publisher = "ACL Main",
-    url = "2305.13788",
-    doi = "10.18653/v1/2023.emnlp-main.278",
-    pages = "4569--4585",
-    arxiv = "2305.13788",
-    preview={hum_vs_llm.png},
-    pdf={https://aclanthology.org/2023.emnlp-main.278.pdf},
-    abstract = "Large language models (LLMs) have shown impressive achievements in solving a broad range of tasks. Augmented by instruction fine-tuning, LLMs have also been shown to generalize in zero-shot settings as well. However, whether LLMs closely align with the human disagreement distribution has not been well-studied, especially within the scope of natural language inference (NLI). In this paper, we evaluate the performance and alignment of LLM distribution with humans using two different techniques to estimate the multinomial distribution: Monte Carlo Estimation (MCE) and Log Probability Estimation (LPE). As a result, we show LLMs exhibit limited ability in solving NLI tasks and simultaneously fail to capture human disagreement distribution. The inference and human alignment performances plunge even further on data samples with high human disagreement levels, raising concerns about their natural language understanding (NLU) ability and their representativeness to a larger human population.",
-    note = {$*$ indicates equal contribution.}}
+  title = "Can Large Language Models Capture Dissenting Human Voices?",
+  author = "Lee$*$, Noah  and
+    An$*$, Na Min  and
+    Thorne, James",
+  editor = "Bouamor, Houda  and
+    Pino, Juan  and
+    Bali, Kalika",
+  booktitle = "EMNLP Main",
+  year = "2023",
+  address = "Singapore",
+  publisher = "ACL Main",
+  url = "2305.13788",
+  doi = "10.18653/v1/2023.emnlp-main.278",
+  pages = "4569--4585",
+  arxiv = "2305.13788",
+  preview={hum_vs_llm.png},
+  pdf={https://aclanthology.org/2023.emnlp-main.278.pdf},
+  abstract = "Large language models (LLMs) have shown impressive achievements in solving a broad range of tasks. Augmented by instruction fine-tuning, LLMs have also been shown to generalize in zero-shot settings as well. However, whether LLMs closely align with the human disagreement distribution has not been well-studied, especially within the scope of natural language inference (NLI). In this paper, we evaluate the performance and alignment of LLM distribution with humans using two different techniques to estimate the multinomial distribution: Monte Carlo Estimation (MCE) and Log Probability Estimation (LPE). As a result, we show LLMs exhibit limited ability in solving NLI tasks and simultaneously fail to capture human disagreement distribution. The inference and human alignment performances plunge even further on data samples with high human disagreement levels, raising concerns about their natural language understanding (NLU) ability and their representativeness to a larger human population.",
+  note = {$*$ indicates equal contribution.}}
 }
 
 @INPROCEEDINGS{10191870,
